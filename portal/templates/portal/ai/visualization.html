@@ -1,0 +1,21 @@
+{% extends 'portal/base.html' %}
+{% block content %}
+
+<h2>Data Visualization</h2>
+
+<canvas id="aiChart"></canvas>
+
+<script>
+new Chart(document.getElementById('aiChart'), {
+    type: 'line',
+    data: {
+        labels: ['Sem1','Sem2','Sem3','Sem4'],
+        datasets: [{
+            label: 'Performance',
+            data: [65,70,80,85]
+        }]
+    }
+});
+</script>
+
+{% endblock %}

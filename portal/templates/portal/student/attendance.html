@@ -1,0 +1,23 @@
+{% extends 'portal/base.html' %}
+{% block content %}
+
+<h2>Attendance</h2>
+
+<p>Predicted Attendance: {{ prediction }}%</p>
+
+<canvas id="attendanceChart"></canvas>
+
+<script>
+new Chart(document.getElementById('attendanceChart'), {
+    type: 'bar',
+    data: {
+        labels: ['Jan','Feb','Mar'],
+        datasets: [{
+            label: 'Attendance %',
+            data: [80,85,{{ prediction }}]
+        }]
+    }
+});
+</script>
+
+{% endblock %}

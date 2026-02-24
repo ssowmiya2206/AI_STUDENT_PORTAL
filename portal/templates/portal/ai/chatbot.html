@@ -1,0 +1,15 @@
+{% extends 'portal/base.html' %}
+{% block content %}
+
+<h2>AI Chatbot</h2>
+
+<form method="POST" class="card p-4">
+    <input class="form-control mb-3" name="message" placeholder="Ask about attendance, marks...">
+    <button class="btn btn-primary">Send</button>
+</form>
+
+{% if reply %}
+<p><b>Bot:</b> {{ reply }}</p>
+{% endif %}
+
+{% endblock %}

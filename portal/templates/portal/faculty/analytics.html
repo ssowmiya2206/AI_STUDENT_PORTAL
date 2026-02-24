@@ -1,0 +1,21 @@
+{% extends 'portal/base.html' %}
+{% block content %}
+
+<h2>Student Performance Analytics</h2>
+
+<canvas id="facultyChart"></canvas>
+
+<script>
+new Chart(document.getElementById('facultyChart'), {
+    type: 'bar',
+    data: {
+        labels: ['Top','Average','Weak'],
+        datasets: [{
+            label: 'Students',
+            data: [5,20,3]
+        }]
+    }
+});
+</script>
+
+{% endblock %}

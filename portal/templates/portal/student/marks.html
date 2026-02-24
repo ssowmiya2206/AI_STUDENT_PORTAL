@@ -1,0 +1,21 @@
+{% extends 'portal/base.html' %}
+{% block content %}
+
+<h2>Marks</h2>
+
+<canvas id="marksChart"></canvas>
+
+<script>
+new Chart(document.getElementById('marksChart'), {
+    type: 'line',
+    data: {
+        labels: ['Math','AI','DBMS'],
+        datasets: [{
+            label: 'Marks',
+            data: [75,85,78]
+        }]
+    }
+});
+</script>
+
+{% endblock %}
